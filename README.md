@@ -1,11 +1,17 @@
-# Calpi Max - installation GitHub Pages
+# Calpi Max | GitHub Pages
 
-1. Créer un dépôt GitHub public, par exemple `calpi-max`.
-2. Décompresser cette archive et envoyer les fichiers **à la racine** du dépôt (`index.html`, `manifest.webmanifest`, `sw.js`, `icon-192.png`, `icon-512.png`). Ne pas envoyer uniquement le ZIP.
-3. Dans GitHub : Settings > Pages > Build and deployment > Source : Deploy from a branch > Branch : main > Folder : /(root) > Save.
-4. Ouvrir l'adresse indiquée par GitHub Pages après publication.
-5. iPhone : ouvrir dans Safari > Partager > Sur l'écran d'accueil > Ajouter. Android : ouvrir dans Chrome > menu > Installer l'application ou Ajouter à l'écran d'accueil.
+## Publication
+1. Décompressez le ZIP.
+2. Dans le dépôt GitHub de Calpi Max, remplacez les anciens fichiers à la racine par les 5 fichiers du dossier : `index.html`, `manifest.webmanifest`, `sw.js`, `icon-192.png`, `icon-512.png` (ce README est facultatif).
+3. Vérifiez dans **Settings > Pages** : **Deploy from a branch**, branche `main`, dossier `/(root)`.
+4. Attendez la fin du déploiement puis ouvrez l'URL GitHub Pages.
 
-L'application peut fonctionner hors ligne après un premier chargement réussi. Les modifications ne sont pas automatiquement sauvegardées dans un projet. Pour publier une mise à jour, remplacer les fichiers du dépôt et augmenter la version de CACHE dans sw.js.
+## Téléphone
+- iPhone : Safari > Partager > Sur l'écran d'accueil.
+- Android : Chrome > menu > Installer l'application / Ajouter à l'écran d'accueil.
+- Si l'ancienne version apparaît, fermez et rouvrez l'application. Si nécessaire, actualisez le site dans le navigateur.
 
-Attention : GitHub Pages est public.
+## Remarques
+- La publication GitHub Pages est publique.
+- L'application est statique et peut fonctionner hors ligne après un premier chargement complet.
+- Les projets ne sont pas automatiquement enregistrés. Le calcul de réemploi des chutes reste estimatif et doit être contrôlé avant achat ou découpe.
